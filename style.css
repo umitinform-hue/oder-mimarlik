@@ -135,3 +135,6 @@ a .brand-logo{display:block;height:58px;width:auto;max-width:none;flex:none}
 @media(max-width:680px){.retail-v2 .retail-copy p{font-size:16px}.retail-list li{font-size:15.5px}.retail-shot span{font-size:12.5px;padding:22px 9px 8px}.retail-grid{gap:5px;padding:5px}.retail-badge{width:92px;height:92px;top:-36px;right:6px}.retail-badge>span{font-size:22px}.retail-gallery .retail-caption{font-size:13px}}
 
 .country-page-link{margin:26px 0 0;text-align:center}.country-page-link a{display:inline-block;padding:16px 26px;border:1px solid #b89b59;background:#fbf8f1;color:#1d221c;font-weight:700;font-size:15px;letter-spacing:.01em;text-decoration:none;transition:background .2s,color .2s}.country-page-link a:hover{background:#1d221c;color:#f8f5eb}
+
+/* 2026-12-02 logo: ÖDER | YAPI & MİMARLIK & MOBİLYA (daha geniş; küçük ekranlarda yükseklik düşürüldü) */
+@media(max-width:1180px){a .brand-logo{height:42px}}@media(max-width:900px){a .brand-logo{height:36px}}@media(max-width:680px){a .brand-logo{height:36px}.brand-footer .brand-logo{height:40px}}
