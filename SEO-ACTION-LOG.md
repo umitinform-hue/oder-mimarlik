@@ -94,3 +94,8 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 - areaServed: 12 sayfada Country nesneleri (14 ülke).
 - sitemap.xml: 32 → 43 URL; 288 hreflang alternatifi; llms.txt ülke sayfaları.
 - Haftalık Balkan modülü OTOMASYON-DURUM.md'ye eklendi.
+
+## 2026-12-02 — Logo ve video kapağı
+
+- Yeni logo assets/logo/oder-yapi-mimarlik-mobilya-v2.webp (ÖDER | YAPI & MİMARLIK, altında & MOBİLYA; amblem korunarak) 43 dosyada (tüm HTML başlık/altbilgi + şema logo adresi, 11 ülke sayfası dahil). Küçük ekranlarda logo yüksekliği 42/36 px.
+- Tekstil fuarı videosu: müşteri logosu görünen ilk kare yerine logosuz kapak (thumbs/magaza-bankosu-teshir-alani-kapak.jpg); ana sayfa galerisinde poster desteği (videos.js poster alanı), hizmet sayfası poster, VideoObject ve video-sitemap küçük resmi güncellendi.
