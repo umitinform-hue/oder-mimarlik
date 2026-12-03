@@ -82,3 +82,7 @@ Tasarım, özel üretim ve uygulama birlikte ya da ayrı ayrı görüşülebilir
 - [Дизајн на ентериер и мебел по нарачка за проекти во Северна Македонија](https://odermimarlik.com/mk/enterier-mebel/) — mk-MK
 - [Notranje oblikovanje in pohištvo po meri za projekte v Sloveniji](https://odermimarlik.com/sl/notranje-oblikovanje-pohistvo/) — sl-SI
 - [Dizajn enterijera i namještaj po mjeri za projekte u Crnoj Gori](https://odermimarlik.com/me/enterijer-namjestaj/) — sr-ME
+
+## Yerel dilde rehber/blog çevirileri (Balkanlar)
+
+- [Мебели по поръчка или готови мебели?](https://odermimarlik.com/bg/mebeli-po-porachka-ili-gotovi-mebeli/) — bg-BG; Türkçe asıl: https://odermimarlik.com/blog/olcuye-ozel-mobilya-mi-hazir-mobilya-mi/
