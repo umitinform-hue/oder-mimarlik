@@ -99,3 +99,9 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 
 - Yeni logo assets/logo/oder-yapi-mimarlik-mobilya-v2.webp (ÖDER | YAPI & MİMARLIK, altında & MOBİLYA; amblem korunarak) 43 dosyada (tüm HTML başlık/altbilgi + şema logo adresi, 11 ülke sayfası dahil). Küçük ekranlarda logo yüksekliği 42/36 px.
 - Tekstil fuarı videosu: müşteri logosu görünen ilk kare yerine logosuz kapak (thumbs/magaza-bankosu-teshir-alani-kapak.jpg); ana sayfa galerisinde poster desteği (videos.js poster alanı), hizmet sayfası poster, VideoObject ve video-sitemap küçük resmi güncellendi.
+
+## 2026-12-02 — Projeler/galeri fotoğraf temizliği
+
+- 21 saha fotoğrafında telefon filigranı ("Galaxy A24", 1 adet "Redmi") alttan %12 kırpılarak kaldırıldı (serkan-004…023, 026; orijinaller originals/ altında korunuyor; galeride "büyük görsel" artık temiz sürümü açıyor).
+- serkan-024: siyah ekran kenarları kırpıldı. serkan-060 (telefon ekran görüntüsü, tarayıcı arayüzü görünüyor) galeri listesinden çıkarıldı (dosya silinmedi). Galeri 65 → 64 fotoğraf.
+- Projeler bölümü 2. kart: işçi montaj görseli yerine gerçek mutfak dolabı fotoğrafı (serkan-012), 12 sayfa.
