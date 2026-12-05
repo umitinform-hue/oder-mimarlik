@@ -105,3 +105,4 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 - 21 saha fotoğrafında telefon filigranı ("Galaxy A24", 1 adet "Redmi") alttan %12 kırpılarak kaldırıldı (serkan-004…023, 026; orijinaller originals/ altında korunuyor; galeride "büyük görsel" artık temiz sürümü açıyor).
 - serkan-024: siyah ekran kenarları kırpıldı. serkan-060 (telefon ekran görüntüsü, tarayıcı arayüzü görünüyor) galeri listesinden çıkarıldı (dosya silinmedi). Galeri 65 → 64 fotoğraf.
 - Projeler bölümü 2. kart: işçi montaj görseli yerine gerçek mutfak dolabı fotoğrafı (serkan-012), 12 sayfa.
+- 2026-12-03: Tekstil fuarı videosu (magaza-bankosu-teshir-alani.mp4) müşteri logosu görünen bölümler çıkarılarak 71 sn → 24 sn kırpıldı; video-sitemap süresi güncellendi.
