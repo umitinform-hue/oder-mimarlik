@@ -107,3 +107,4 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 - Projeler bölümü 2. kart: işçi montaj görseli yerine gerçek mutfak dolabı fotoğrafı (serkan-012), 12 sayfa.
 - 2026-12-03: Tekstil fuarı videosu (magaza-bankosu-teshir-alani.mp4) müşteri logosu görünen bölümler çıkarılarak 71 sn → 24 sn kırpıldı; video-sitemap süresi güncellendi.
 - 2026-12-07: Chrome lookalike uyarısı için /.well-known/assetlinks.json (lookalikes/allowlist) ve .nojekyll eklendi.
+- 2026-12-08: Dil menüsüne translate="no" eklendi (Chrome çevirisi BG etiketini EN'ye çeviriyordu).
