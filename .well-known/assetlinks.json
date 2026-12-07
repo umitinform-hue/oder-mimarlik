@@ -1,0 +1,6 @@
+[
+  {"relation": ["lookalikes/allowlist"], "target": {"namespace": "web", "site": "https://odermimarlik.com"}},
+  {"relation": ["lookalikes/allowlist"], "target": {"namespace": "web", "site": "https://xn--odermimarlk-8zb.com"}},
+  {"relation": ["lookalikes/allowlist"], "target": {"namespace": "web", "site": "https://xn--odermimarlk-8zb.com.tr"}},
+  {"relation": ["lookalikes/allowlist"], "target": {"namespace": "web", "site": "https://odermimarlik.com.tr"}}
+]
