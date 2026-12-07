@@ -1,7 +1,7 @@
 const tx=(s,t)=>{let r=s;try{const l=document.documentElement.lang==='sr-ME'?'me':document.documentElement.lang;const d=(window.ODER_I18N||{})[l];if(d&&d[s])r=d[s]}catch{}return t===undefined?r:r.replace('{t}',t)};
 const CONTACT_EMAIL = "info@odergroup.com.tr";
 // Öder Mimarlık Proje Talebi — Formspree endpoint.
-const FORM_ENDPOINT = "https://formspree.io/f/xqpqkdpr";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/info@odergroup.com.tr";
 const scriptElement=[...document.scripts].find((script)=>script.src.includes("/script.js"));
 const siteRoot=scriptElement?new URL("./",scriptElement.src):new URL("./",location.href);
 const assetUrl=(path)=>new URL(path,siteRoot).pathname;
@@ -114,12 +114,15 @@ contactForm.addEventListener('submit',async event=>{
     const submitButton=form.querySelector('button[type="submit"]');
     submitButton.disabled=true; feedback.textContent=tx('Talebiniz gönderiliyor…');
     try{
-      const response=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify(payload)});
-      if(!response.ok) throw new Error('form_endpoint_failed');
-      track('generate_lead',{lead_method:'formspree',service:'genel_proje_talebi',city:payload.location});
+      const fsBody={'Ad Soyad':payload.name,'E-posta':payload.email||'Belirtilmedi','Telefon':payload.phone||'Belirtilmedi','Konum':payload.location,'Proje':payload.message,'KVKK onayı':payload.kvkk_consent,'Sayfa':payload.page_url,_subject:`odermimarlik.com — Yeni Proje/Teklif Talebi — ${payload.name}`,_template:'table',_captcha:'false',_honey:data.get('_honey')||''};
+      if(payload.email) fsBody._replyto=payload.email;
+      const response=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify(fsBody)});
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok||String(result.success)!=='true') throw new Error('form_endpoint_failed');
+      track('generate_lead',{lead_method:'formsubmit',service:'genel_proje_talebi',city:payload.location});
       feedback.textContent=tx('Talebiniz ulaştı. En kısa sürede sizinle iletişime geçeceğiz.'); form.reset();
     }catch(error){
-      track('form_error',{lead_method:'formspree'});feedback.textContent=tx('Gönderim şu anda tamamlanamadı. WhatsApp’tan yazabilir veya info@odergroup.com.tr adresine e-posta gönderebilirsiniz.');
+      track('form_error',{lead_method:'formsubmit'});feedback.textContent=tx('Gönderim şu anda tamamlanamadı. WhatsApp’tan yazabilir veya info@odergroup.com.tr adresine e-posta gönderebilirsiniz.');
     }finally{submitButton.disabled=false}
     return;
   }

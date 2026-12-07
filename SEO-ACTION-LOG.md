@@ -108,3 +108,4 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 - 2026-12-03: Tekstil fuarı videosu (magaza-bankosu-teshir-alani.mp4) müşteri logosu görünen bölümler çıkarılarak 71 sn → 24 sn kırpıldı; video-sitemap süresi güncellendi.
 - 2026-12-07: Chrome lookalike uyarısı için /.well-known/assetlinks.json (lookalikes/allowlist) ve .nojekyll eklendi.
 - 2026-12-08: Dil menüsüne translate="no" eklendi (Chrome çevirisi BG etiketini EN'ye çeviriyordu).
+- 2026-12-08: İletişim formu Formspree'den FormSubmit'e (info@odergroup.com.tr, odergroup.com.tr ile aynı) geçirildi; honeypot eklendi.
