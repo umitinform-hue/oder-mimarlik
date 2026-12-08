@@ -78,3 +78,6 @@ body{background:#fbfaf6}
 .contact-detail a{display:inline-block;padding:10px 0;min-height:44px}
 .qb-actions a{min-height:48px;display:inline-flex;align-items:center}
 footer a[href^="tel:"],footer a[href^="mailto:"],footer a[href="#iletisim"]{display:inline-block;padding:10px 0;min-height:44px}
+.statement p{color:#e6e2d6!important}
+.project-disclaimer{color:#55574f!important}
+.steps>div>span{color:#a9532f!important}
