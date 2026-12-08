@@ -24,7 +24,7 @@ function setLanguage(lang){
   langButton.innerHTML=`${languageNames[lang]||lang.toUpperCase()} <span>⌄</span>`;try{localStorage.setItem('oder-language',lang)}catch{}
 }document.querySelectorAll('[data-translate]').forEach(button=>button.addEventListener('click',()=>{track('language_select',{language:button.dataset.translate});setLanguage(button.dataset.translate);window.dispatchEvent(new CustomEvent('oder:language',{detail:button.dataset.translate}))}));
 window.dataLayer=window.dataLayer||[];
-function track(name, detail={}){const eventName=`oder_${name}`;window.dataLayer.push({event:eventName,...detail});if(typeof window.gtag==='function')window.gtag('event',eventName,detail);window.dispatchEvent(new CustomEvent(`oder:${name}`,{detail}))}
+function track(name, detail={}){const eventName=`oder_${name}`;window.dataLayer.push({event:eventName,...detail});window.dispatchEvent(new CustomEvent(`oder:${name}`,{detail}))}
 document.querySelectorAll('a[href^="tel:"],a[href*="wa.me"],a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>track(a.href.includes('wa.me')?'whatsapp_click':a.href.startsWith('tel:')?'phone_click':'email_click',{href:a.href})));
 document.querySelectorAll('.service-card,.hero-actions a,.estimate-action').forEach(a=>a.addEventListener('click',()=>track('cta_click',{text:a.textContent.trim()})));document.querySelectorAll('.hero-actions .button').forEach(a=>a.addEventListener('click',()=>track('hero_cta_click',{text:a.textContent.trim()})));document.querySelectorAll('#portfolio-gallery a').forEach(a=>a.addEventListener('click',()=>track('project_gallery_open',{href:a.href})));
 
