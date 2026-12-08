@@ -109,3 +109,4 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 - 2026-12-07: Chrome lookalike uyarısı için /.well-known/assetlinks.json (lookalikes/allowlist) ve .nojekyll eklendi.
 - 2026-12-08: Dil menüsüne translate="no" eklendi (Chrome çevirisi BG etiketini EN'ye çeviriyordu).
 - 2026-12-08: track() artık gtag çağırmıyor; oder_* olayları yalnız GTM etiketiyle GA4'e (G-0W7TC2R0W5) gidiyor (çift sayım giderildi).
+- 2026-12-08: Hız + erişilebilirlik: video galerisi preload="none" + kapak; LCP görseli preload; galeri/proje fotoğrafları 480/960 webp srcset (65 foto 5,9 MB → 1,2 MB); turuncu #a9532f (beyaz 5,3:1); dokunma hedefleri ≥44 px; /hizmetler/ liste sayfası (ItemList + Breadcrumb) ve sitemap; 31 alt sayfada doğrudan gtag çağrısı kaldırıldı.
