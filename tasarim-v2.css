@@ -1,5 +1,5 @@
 /* Öder Mimarlık — ana sayfa kurumsal tasarım taslağı v2 (02.12.2026) — yalnız index.html'e bağlı */
-:root{--v2-ink:#16190f;--v2-gold:#b08048;--v2-cream:#f7f4ec;--v2-orange:#c4683f}
+:root{--v2-ink:#16190f;--v2-gold:#b08048;--v2-cream:#f7f4ec;--v2-orange:#a9532f}
 body{background:#fbfaf6}
 .announcement{background:#16190f;color:#e9e3d2}
 .announcement a{color:#e2c779}
@@ -23,7 +23,7 @@ body{background:#fbfaf6}
 .hero-lead{color:#e9e5da!important;font-size:clamp(17px,1.5vw,20px)!important;max-width:560px}
 .hero-actions{gap:14px!important;margin-top:30px!important;flex-wrap:wrap}
 .hero-actions .button-orange{background:var(--v2-orange)!important;padding:20px 30px!important;font-size:16px!important;font-weight:800;box-shadow:0 14px 30px rgba(196,104,63,.35)}
-.hero-actions .button-orange:hover{background:#a9532f!important}
+.hero-actions .button-orange:hover{background:#8a4224!important}
 .hero-actions .text-link{color:#fff!important;border-color:rgba(255,255,255,.55)!important;padding:18px 26px;border:1px solid rgba(255,255,255,.55);font-weight:700}
 .hero-b2b-link{display:inline-block;color:#d9d3c4!important;margin:18px 22px 0 0!important;font-size:13px}
 .hero-b2b-link b{color:#fff}
@@ -67,3 +67,14 @@ body{background:#fbfaf6}
 @media(max-width:760px){.hero{min-height:auto!important;padding-top:150px!important}.hero-copy{padding-top:0!important}.hero-copy h1{font-size:46px!important}.hero-lead{font-size:16px!important}.hero-b2b-link{font-size:12px;margin-top:12px!important}}
 .statement .button-light{background:transparent!important;color:#fff!important;border:1px solid #e2c779!important}
 .statement .button-light:hover{background:#e2c779!important;color:#16190f!important}
+
+/* 8 Ara 2026 erişilebilirlik: kontrast (WCAG AA) ve dokunma hedefleri */
+.button-orange,.card-cta-btn{background:var(--v2-orange)!important;color:#fff!important}
+.statement .eyebrow{color:#f1ead8!important}
+.conversion-rail{font-size:12px}
+.conversion-rail a{min-height:44px;min-width:44px;padding:0 16px;font-size:12px}
+.conversion-rail a:last-child{background:var(--v2-orange)!important;color:#fff!important}
+.contact-detail b{font-size:14px}.contact-detail small{font-size:12px;line-height:1.6}
+.contact-detail a{display:inline-block;padding:10px 0;min-height:44px}
+.qb-actions a{min-height:48px;display:inline-flex;align-items:center}
+footer a[href^="tel:"],footer a[href^="mailto:"],footer a[href="#iletisim"]{display:inline-block;padding:10px 0;min-height:44px}
