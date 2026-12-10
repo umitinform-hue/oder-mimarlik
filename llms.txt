@@ -84,6 +84,20 @@ Tasarım, özel üretim ve uygulama birlikte ya da ayrı ayrı görüşülebilir
 - [Notranje oblikovanje in pohištvo po meri za projekte v Sloveniji](https://odermimarlik.com/sl/notranje-oblikovanje-pohistvo/) — sl-SI
 - [Dizajn enterijera i namještaj po mjeri za projekte u Crnoj Gori](https://odermimarlik.com/me/enterijer-namjestaj/) — sr-ME
 
+## Fuar standı sayfaları (yerel dillerde; İstanbul fuarları için)
+
+- [Exhibition stand design and build for trade fairs in Istanbul](https://odermimarlik.com/en/exhibition-stand-design-istanbul/) — en
+- [Дизайн и изграждане на изложбени щандове за изложения в Истанбул](https://odermimarlik.com/bg/izlozhbeni-shtandove/) — bg-BG
+- [Design și execuție de standuri expoziționale pentru târguri în Istanbul](https://odermimarlik.com/ro/standuri-expozitionale/) — ro-RO
+- [Dizajn i izrada sajamskih standova za sajmove u Istanbulu](https://odermimarlik.com/sr/sajamski-standovi/) — sr-RS
+- [Dizajn dhe ndërtim stendash për panaire në Stamboll](https://odermimarlik.com/sq/stenda-panairi/) — sq-AL
+- [Σχεδιασμός και κατασκευή περιπτέρων για εκθέσεις στην Κωνσταντινούπολη](https://odermimarlik.com/el/periptera-ektheseon/) — el-GR
+- [Dizajn i izrada sajamskih štandova za sajmove u Istanbulu](https://odermimarlik.com/bs/sajamski-standovi/) — bs-BA
+- [Dizajn i izrada sajamskih štandova za sajmove u Istanbulu](https://odermimarlik.com/hr/sajamski-standovi/) — hr-HR
+- [Дизајн и изработка на саемски штандови за саеми во Истанбул](https://odermimarlik.com/mk/saemski-shtandovi/) — mk-MK
+- [Oblikovanje in izdelava sejemskih razstavnih prostorov za sejme v Istanbulu](https://odermimarlik.com/sl/sejemski-razstavni-prostori/) — sl-SI
+- [Dizajn i izrada sajamskih štandova za sajmove u Istanbulu](https://odermimarlik.com/me/sajamski-standovi/) — sr-ME
+
 ## Yerel dilde rehber/blog çevirileri (Balkanlar)
 
 - [Мебели по поръчка или готови мебели?](https://odermimarlik.com/bg/mebeli-po-porachka-ili-gotovi-mebeli/) — bg-BG; Türkçe asıl: https://odermimarlik.com/blog/olcuye-ozel-mobilya-mi-hazir-mobilya-mi/
