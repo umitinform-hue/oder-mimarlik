@@ -87,3 +87,4 @@ Tasarım, özel üretim ve uygulama birlikte ya da ayrı ayrı görüşülebilir
 ## Yerel dilde rehber/blog çevirileri (Balkanlar)
 
 - [Мебели по поръчка или готови мебели?](https://odermimarlik.com/bg/mebeli-po-porachka-ili-gotovi-mebeli/) — bg-BG; Türkçe asıl: https://odermimarlik.com/blog/olcuye-ozel-mobilya-mi-hazir-mobilya-mi/
+- [Έπιπλα κατά παραγγελία ή έτοιμα έπιπλα;](https://odermimarlik.com/el/epipla-kata-paraggelia-i-etoima-epipla/) — el-GR; Türkçe asıl: https://odermimarlik.com/blog/olcuye-ozel-mobilya-mi-hazir-mobilya-mi/
