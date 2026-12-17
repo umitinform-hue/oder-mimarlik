@@ -114,3 +114,4 @@ Bu maddeler, hesap girişi, doğrulama veya işletme adına veri işleme onayı 
 - 2026-12-09: Ana sayfa fuar standı ve tekstil fuarı kartlarındaki müşteri logolu görseller (Arslanlı, D&C) logosuz görsellerle değiştirildi (Ümit onayı 9 Ara 17:13).
 - 2026-12-03 (otomasyon tur 7): Dil sayfalarında VideoObject yerel dile çevrildi; ülke sayfası title/description uzunlukları; 11 ülke sayfasına mobil sabit CTA; Balkan 1. hafta /bg/ blog çevirisi.
 - 2026-12-10 (otomasyon tur 8): Balkan 2. hafta /el/epipla-kata-paraggelia-i-etoima-epipla/ (tr ↔ bg ↔ el hreflang); bs/hr/me fuar sayfalarında ayrışan title/description; TR ve sl fuar açıklaması ≤160; 404 meta description; llms.txt'ye 11 dil fuar sayfası (sitemap kapsaması 57/57).
+- 2026-12-17 (otomasyon tur 9): Regresyon 0 (57 sayfa). Balkan 3. hafta /ro/ghid-alegerea-dulapurilor-de-bucatarie/ (/rehber/mutfak-dolabi-secimi/ çevirisi; tr ↔ ro hreflang; ro ülke + dil ana sayfasından iç link; sitemap 58; llms.txt 58/58).
