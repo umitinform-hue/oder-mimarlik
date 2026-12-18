@@ -83,6 +83,7 @@ Tur 9 (17 Ara, zamanlanmış): SEO teknik İyi; içerik Orta; AIO İyi; CRO İyi
 | — | llms.txt sitemap kapsaması (11 dil fuar sayfası tek satırda adressiz) | aynı | 46/56 → 57/57 URL |
 | — | BEKLEYEN 8: SEO-ACTION-LOG.md tur 7–8 kaydı (PR #15 5 Ara'da birleşti) | aynı | eklendi |
 | — | BEKLEYEN 10: fuar formlarında yanıt süresi sözü ("24 saat", "bir iş günü") | 18 Ara, `otomasyon/fuar-form-yanit-suresi-2026-12-18` | süre iddiası 12 → 0 sayfa; üretici betikte 11 → 0 |
+| — | Fuar standı formlarında KVKK onay kutusu yok | 18 Ara, `otomasyon/fuar-form-kvkk-2026-12-18` | kvkk_consent 0/12 → 12/12 form; Playwright 24/24 (390 + 1366 px): işaretsiz gönderilemiyor, işaretliyken `accepted` gidiyor, taşma yok, JS hatası 0 |
 | — | Balkan modülü 3. hafta (ro) | 17 Ara tur 9, `otomasyon/seo-aio-cro-2026-12-17` | /ro/ghid-alegerea-dulapurilor-de-bucatarie/ (/rehber/mutfak-dolabi-secimi/ çevirisi); sitemap 57 → 58; hreflang tr-TR ↔ ro-RO + x-default (TR rehberde hreflang 0 → 3); ro ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 57/57 → 58/58 |
 
 ## BALKAN GÖRÜNÜRLÜK PLANI (27.11.2026, Ümit'in talebi: "sitenin ilgili dilleri olan Balkan ülkelerinde görünmesini sağlayacak sistem")
@@ -120,7 +121,7 @@ Gerekirse site tasarımı komple değiştirilebilir; ancak Google görünürlü�
 6. **ÇÖZÜLDÜ (03.12.2026) – Dil sayfalarında VideoObject açıklaması Türkçe.**
 7. **ÇÖZÜLDÜ (10.12.2026) – 404.html meta description.** (og yok; noindex, gerek görülmedi)
 8. **ÇÖZÜLDÜ (10.12.2026) – SEO-ACTION-LOG.md tur 7–8 kaydı.**
-9. **KARARA BAĞLANDI (18.12.2026) – 12 fuar standı formu:** Ümit: "telefon isteğe bağlı, e-posta zorunlu" → formlar olduğu gibi kaldı. Açık kalan tek nokta: fuar formlarında KVKK onay kutusu (`kvkk_consent`) yok; kullanıcıya ayrıca soruldu, yanıt gelene kadar değiştirilmez.
+9. **ÇÖZÜLDÜ (18.12.2026) – 12 fuar standı formu:** Ümit: "telefon isteğe bağlı, e-posta zorunlu" (formlar böyle kaldı) ve "kutu eklensin" → KVKK onay kutusu (`kvkk_consent`, zorunlu) 12/12 forma eklendi; metin her dilin ana sayfa formundaki onaylı metin, bağlantı ana sayfadaki #gizlilik notuna.
 10. **ÇÖZÜLDÜ (18.12.2026) – Fuar formlarında yanıt süresi iddiası:** Ümit kararı otomasyona bıraktı; süre içermeyen cümleye çevrildi ("size e-posta veya telefonla dönüş yapılır" ve 11 dilde karşılığı). 12/12 sayfa + scripts/stand_i18n.py.
 2. **ÇÖZÜLDÜ (19.11.2026) – Formlar**: telefon zorunlu, e-posta isteğe bağlı (kullanıcı kararı; ana sayfa + 11 dil).
 3. **UYARI – Büyük kaynak logolar** (assets/logo/*-source.png, 1,7–1,9 MB) hiçbir sayfada kullanılmıyor; silme yasak, dokunulmadı.
@@ -139,6 +140,7 @@ Gerekirse site tasarımı komple değiştirilebilir; ancak Google görünürlü�
 
 ## Kullanıcının verdiği bilgiler
 - 18.12.2026: Fuar standı formlarında telefon isteğe bağlı, e-posta zorunlu (ana formdan farklı, bilinçli). Yanıt süresi sözü için kararı otomasyona bıraktı.
+- 18.12.2026: Fuar standı formlarına KVKK onay kutusu eklensin.
 - 02.12.2026: Logo "ÖDER | YAPI & MİMARLIK & MOBİLYA" olacak (PR #10'daki "YAPI MİMARLIK / MOBİLYA" yerine); tekstil fuarı videosunun yalnız kapak görseli değişecek (video kalır).
 - 26.11.2026 (2): Logo, ÖDER GROUP kurumsal logo kılavuzundaki (Temmuz 2026) "ÖDER GROUP · İNŞAAT & MİMARLIK" alt marka logosu olacak; sitede yatay dizilim (amblem + yazı). B2B bölümünde yazılar büyük ve net, 4 tıklanabilir fotoğraf, "ÖDER MOBİLYA" damgası yerine "Kurumsal teklif" rozeti; "Ürün teşhir rafları ve mağaza mobilyası · saha arşivinden örnek" yazısı kalır. Google için rehber ve blog sayfaları (başlangıç: 3 rehber + 3 blog). Bing'de yer alma. Mobil açılış 2,5 sn'den kısa.
 - 26.11.2026: Logo yazısı daha kurumsal olmalı; hizmetlerde tüm hizmetler ve daha çekici görseller (TV ekranlı görsel olmasın); menü tıklamasındaki boşluk giderilmeli; saha fotoğrafları bağlantısı büyük ve dikkat çekici olmalı; bireysel ev sayfasında logo eksik; Mobilya Tasarım ve Hizmetler aynı yere gitmemeli. Hepsi uygulandı (otomasyon/gorsel-duzeltmeler-2026-11-26).

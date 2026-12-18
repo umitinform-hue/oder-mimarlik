@@ -9,13 +9,21 @@ E = lambda s: html.escape(s, quote=True)
 
 def url(k): return f"{BASE}/{k}/{L[k]['slug']}/"
 
+def consent(k):
+    """KVKK onay kutusu: metin dil ana sayfasındaki onaylı form metninden alınır."""
+    import re
+    h = open(os.path.join(os.path.dirname(__file__), "..", k, "index.html"), encoding="utf-8").read()
+    m = re.search(r'<label class="consent"><input[^>]*name="kvkk_consent"[^>]*/?><span>(.*?)</span></label>', h)
+    span = m.group(1).replace('href="#gizlilik"', 'href="../#gizlilik"')
+    return f'<label class="stand-consent"><input type="checkbox" name="kvkk_consent" value="accepted" required><span>{span}</span></label>'
+
 def hreflangs():
     out = [f'<link rel="alternate" hreflang="tr" href="{TR_URL}">']
     out += [f'<link rel="alternate" hreflang="{L[k]["hreflang"]}" href="{url(k)}">' for k in ORDER]
     out.append(f'<link rel="alternate" hreflang="x-default" href="{url("en")}">')
     return "".join(out)
 
-STYLE = """<style>.country-grid{list-style:none;padding:0;margin:18px 0 8px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.country-grid li{border:1px solid #e3dccb;background:#fbf8f1;padding:16px 18px}.country-grid b{display:block;font-size:16px;margin-bottom:6px}.country-grid span{font-size:14px;line-height:1.5;color:#55584f}.country-steps{padding-left:22px}.country-steps li{margin:8px 0}.country-hero{width:100%;max-height:440px;object-fit:cover;object-position:center 40%;display:block}.stand-video video{width:100%;max-width:420px;display:block;margin:12px 0}.stand-form{display:grid;gap:12px;max-width:560px;margin:14px 0 6px}.stand-form label{display:grid;gap:6px;font-size:14px;font-weight:600}.stand-form input,.stand-form textarea{font:inherit;padding:12px;border:1px solid #cfc7b6;border-radius:4px;background:#fff}.stand-form button{font:inherit;font-weight:700;padding:15px 20px;border:0;border-radius:4px;background:#a9532f;color:#fff;cursor:pointer;min-height:48px}.stand-form small{color:#55584f}@media(max-width:680px){.country-grid{grid-template-columns:1fr}}</style>"""
+STYLE = """<style>.country-grid{list-style:none;padding:0;margin:18px 0 8px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.country-grid li{border:1px solid #e3dccb;background:#fbf8f1;padding:16px 18px}.country-grid b{display:block;font-size:16px;margin-bottom:6px}.country-grid span{font-size:14px;line-height:1.5;color:#55584f}.country-steps{padding-left:22px}.country-steps li{margin:8px 0}.country-hero{width:100%;max-height:440px;object-fit:cover;object-position:center 40%;display:block}.stand-video video{width:100%;max-width:420px;display:block;margin:12px 0}.stand-form{display:grid;gap:12px;max-width:560px;margin:14px 0 6px}.stand-form label{display:grid;gap:6px;font-size:14px;font-weight:600}.stand-form input,.stand-form textarea{font:inherit;padding:12px;border:1px solid #cfc7b6;border-radius:4px;background:#fff}.stand-form button{font:inherit;font-weight:700;padding:15px 20px;border:0;border-radius:4px;background:#a9532f;color:#fff;cursor:pointer;min-height:48px}.stand-form small{color:#55584f}.stand-form .stand-consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;font-weight:400;line-height:1.5;color:#55584f}.stand-form .stand-consent input{flex:none;width:20px;height:20px;margin:1px 0 0;padding:0;accent-color:#a9532f}.stand-form .stand-consent a{text-decoration:underline}@media(max-width:680px){.country-grid{grid-template-columns:1fr}}</style>"""
 
 GTM_HEAD = """<!-- Öder Mimarlık için ayrı Google Tag Manager containerı -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}</script>
@@ -51,6 +59,7 @@ def page(k):
 <label>{E(c['f_fair'])}<input name="fair" required></label>
 <label>{E(c['f_size'])}<input name="stand_size"></label>
 <label>{E(c['f_msg'])}<textarea name="message" rows="4"></textarea></label>
+{consent(k)}
 <button type="submit">{E(c['f_send'])} ↗</button><small>{E(c['f_note'])}</small></form>"""
     return f"""<!doctype html>
 <html lang="{lang}">
