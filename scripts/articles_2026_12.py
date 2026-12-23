@@ -7,7 +7,7 @@ DATE_TR = "23 Aralık 2026"
 
 ARTICLES = [
 {
- "section": "rehber", "slug": "avrupa-fuar-standi-kurallari",
+ "section": "rehber", "slug": "avrupa-fuar-standi-kurallari", "alternates": [("tr", "rehber/avrupa-fuar-standi-kurallari/"), ("en", "en/guides/exhibition-stand-rules-in-europe/")],
  "title": "Avrupa'da Fuar Standı Kuralları: Yangın Sınıfı, Yükseklik ve Onay",
  "seo_title": "Avrupa Fuar Standı Kuralları: Yangın Sınıfı | Öder Mimarlık",
  "desc": "Avrupa fuarlarında stand malzemesi yangın sınıfı (B1, EN 13501-1), yükseklik sınırı ve stand onayı. Türk katılımcılar için kontrol listesi.",

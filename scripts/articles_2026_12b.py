@@ -81,7 +81,7 @@ ARTICLES = [
  "links": [("../../sr/sajamski-standovi/", "Sajamski standovi (SR)"), ("../../bs/sajamski-standovi/", "Sajamski standovi (BS)"), ("../../mk/saemski-shtandovi/", "Саемски штандови (MK)")],
 },
 {
- "section": "rehber", "slug": "ata-karnesi-ile-fuar-malzemesi",
+ "section": "rehber", "slug": "ata-karnesi-ile-fuar-malzemesi", "alternates": [("tr", "rehber/ata-karnesi-ile-fuar-malzemesi/"), ("en", "en/guides/ata-carnet-for-trade-fair-goods/")],
  "title": "ATA Karnesi ile Fuar Standı ve Numuneleri Yurt Dışına Götürmek",
  "seo_title": "ATA Karnesi ile Fuar Malzemesi Götürmek | Öder Mimarlık",
  "desc": "ATA karnesi nedir, fuar standı ve numunelerde nasıl kullanılır? Geçerlilik süresi, kullanım sayısı, kapsam dışı eşya ve başvuru için hazırlanacaklar.",
@@ -118,7 +118,7 @@ ARTICLES = [
  "links": [("../../rehber/avrupa-fuar-standi-kurallari/", "Avrupa'da fuar standı kuralları"), ("../../hizmetler/fuar-standi-tasarimi/", "Fuar standı tasarımı"), ("../../rehber/fuar-standi-hazirlik/", "Fuar Standı Hazırlık Rehberi")],
 },
 {
- "section": "rehber", "slug": "avrupa-ve-balkan-mobilya-fuarlari-2027",
+ "section": "rehber", "slug": "avrupa-ve-balkan-mobilya-fuarlari-2027", "alternates": [("tr", "rehber/avrupa-ve-balkan-mobilya-fuarlari-2027/"), ("en", "en/guides/furniture-and-interior-trade-fairs-2027/")],
  "title": "2027'de Avrupa ve Balkanlar'daki Mobilya ve İç Mimari Fuarları",
  "seo_title": "2027 Avrupa ve Balkan Mobilya Fuarları | Öder Mimarlık",
  "desc": "Maison&Objet Paris (14–18 Ocak), Salone del Mobile Milano (13–18 Nisan), Belgrad Yapı ve Mobilya fuarları: 2027 tarihleri ve stand takvimi.",
