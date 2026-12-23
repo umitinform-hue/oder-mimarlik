@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """Rehber/blog yazılarını mevcut rehber şablonuyla üretir ve hub sayfalarına, site haritasına, llms.txt'ye ekler.
-Kullanım: python3 scripts/build_articles.py"""
+Kullanım: python3 scripts/build_articles.py [veri_modülü]  (ör. articles_2026_12b)"""
 import html, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
-from articles_2026_12 import ARTICLES, DATE, DATE_TR
+import importlib
+_mod = importlib.import_module(sys.argv[1] if len(sys.argv) > 1 else 'articles_2026_12')
+ARTICLES, DATE, DATE_TR = _mod.ARTICLES, _mod.DATE, _mod.DATE_TR
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://odermimarlik.com/"
@@ -138,7 +140,7 @@ def main():
         if loc not in s:
             add += f"- [{a['title']}]({loc}): {a['desc']}\n"
     if add:
-        s = s.rstrip("\n") + "\n\n## Güncel rehber ve blog yazıları (Aralık 2026)\n" + add; open(ll, "w").write(s)
+        s = s.rstrip("\n") + ("\n" if "## Güncel rehber ve blog yazıları (Aralık 2026)" in s else "\n\n## Güncel rehber ve blog yazıları (Aralık 2026)\n") + add; open(ll, "w").write(s)
 
 if __name__ == "__main__":
     main()
