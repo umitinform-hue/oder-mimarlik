@@ -82,6 +82,9 @@ def page(a, others):
     footl = " · ".join(f'<a href="{up}{h}">{e(t)}</a>' for h, t in T["foot_links"])
     hero = up + a["image"]
     alts = "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}{p}">' for l, p in a.get("alternates", []))
+    if a.get("alternates") and not any(l == "x-default" for l, _ in a["alternates"]):
+        xd = next((p for l, p in a["alternates"] if l.startswith("tr")), a["alternates"][0][1])
+        alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}{xd}">'
     return f'''<!doctype html>
 <html lang="{LANG}">
 <head>
