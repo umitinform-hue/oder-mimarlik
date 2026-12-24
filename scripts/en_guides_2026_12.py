@@ -13,7 +13,7 @@ ARTICLES = [
  "section": "en/guides", "slug": "custom-furniture-and-shopfitting-from-turkey",
  "title": "Custom Furniture and Shopfitting from Turkey for Balkan and European Projects",
  "seo_title": "Custom Furniture & Shopfitting from Turkey | Öder Mimarlık",
- "desc": "How ordering custom furniture, display units and shop fit-out from Istanbul works for clients in the Balkans and the EU: process, trade rules, documents and timing.",
+ "desc": "Ordering custom furniture, display units and shop fit-out from Istanbul for the Balkans and the EU: process, trade rules, documents and timing.",
  "image": "assets/optimized/portfolio/serkan-015-960.webp", "image_alt": "Illuminated glass display cabinets made to measure",
  "answer": "Clients in the Balkans and the EU can order made-to-measure furniture, display units and shop fit-out from Istanbul: the work is measured and designed, built in the workshop, shipped and installed on site. Turkey and the EU have a Customs Union for industrial goods, and Turkey has a free trade agreement with Serbia, which makes cross-border projects practical; each shipment still needs the right documents.",
  "sections": [
@@ -51,7 +51,7 @@ ARTICLES = [
  "section": "en/guides", "slug": "exhibition-stand-rules-in-europe",
  "title": "Exhibition Stand Rules in Europe: Fire Class, Height Limits and Approval",
  "seo_title": "Exhibition Stand Rules in Europe: Fire Class | Öder Mimarlık",
- "desc": "Stand materials at German and European trade fairs: fire class B1 / EN 13501-1, height limits, stand construction approval and ceilings. A checklist for exhibitors.",
+ "desc": "Stand rules at German and European trade fairs: fire class B1 / EN 13501-1, height limits, construction approval and ceilings. A checklist for exhibitors.",
  "image": "assets/rehber/avrupa-fuar-standi-kurallari.webp", "image_alt": "Custom-built exhibition stand",
  "answer": "At German and other European trade fairs, stand materials usually must be at least flame-retardant (DIN 4102-1 class B1 or a stated EN 13501-1 class), and stands that exceed the standard height, have two storeys or are covered need prior approval. The exact rules are in each venue's Technical Guidelines, so the design should follow them from the start.",
  "sections": [
