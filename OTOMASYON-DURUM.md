@@ -109,11 +109,19 @@ Haftalık Balkan modülü (zamanlanmış görev her turda uygular):
 1. Regresyon: 11 ülke sayfası + 11 dil ana sayfası — hreflang karşılıklılığı, canonical, title/description dilinde ve ülke adı içeriyor, sitemap alternatifleri, ülke sayfası bağlantısı ana sayfada.
 2. Haftanın dili (sıra: bg → el → ro → sr → hr → sl → sq → mk → bs → me → en, sonra başa dön): o dile bir rehber/blog yazısının çevirisini ekle (/<dil>/<yerel-slug>/; Türkçe asıl yazıyla karşılıklı hreflang; Article + FAQPage; ülke sayfasından ve dil ana sayfasından iç link; sitemap + llms.txt). Çeviri asıl metne sadık; yeni iddia yok.
 3. Görünürlük gözlemi: WebSearch ile haftanın dilinde 2 sorgu (ör. "интериорен дизайн мебели по поръчка", "εσωτερική αρχιτεκτονική έπιπλα κατά παραγγελία"); odermimarlik.com çıktı mı not et (arama aracının ABD tabanlı olduğunu belirt).
-4. Kullanıcıdan gereken (raporda): Search Console'da odermimarlik.com mülkü + sitemap gönderimi; Bing Webmaster Tools (IndexNow anahtarı mevcut); ülkelerde gerçek iş ortağı/proje/yorum varsa bilgi.
+4. Search Console / Bing: otomasyon işi (aşağıdaki "Search Console ve IndexNow" bölümü). Kullanıcıdan yalnız ülkelerde gerçek iş ortağı/proje/yorum varsa bilgi.
 
 Yayınlananlar: bg (3 Ara, /bg/mebeli-po-porachka-ili-gotovi-mebeli/); el (10 Ara, /el/epipla-kata-paraggelia-i-etoima-epipla/); ro (17 Ara, /ro/ghid-alegerea-dulapurilor-de-bucatarie/); sr (24 Ara, /sr/vodic-za-pripremu-sajamskog-standa/); hr (26 Ara, /hr/odabir-podnih-obloga/).
 
 Sıradaki yayın: 6. hafta sl (öneri: /blog/kucuk-ev-dekorasyonu/ veya /rehber/magaza-showroom-teshir-planlama/ çevirisi; sl-SI).
+
+## Search Console ve IndexNow (26.12.2026, Ümit: "bunların hepsini sen yapacaksın")
+
+- Mülk VAR: `https://odermimarlik.com/` URL ön eki mülkü 25 Eki 2026'da umitoder@odergroup.com.tr hesabında HTML dosyasıyla doğrulandı; sitemap.xml (o gün 23 sayfa) ve video-sitemap.xml "Başarılı" (INTEGRATION-PERFORMANCE-AUDIT-2026-10-25.md). Yeni mülk açılmaz; kullanıcıdan "mülk açın" istenmez.
+- Riskli olan Search Console değil, Öder Mimarlık için ayrı Google İşletme Profili açmaktır (mükerrer profil; GBP-ODER-MIMARLIK-BAGIMSIZ-MARKA-PLANI.md). Ayrı profil açılmaz; paylaşımlar ÖDER GROUP profilinden (kullanıcı kararı).
+- Her turun işi (otomasyon yapar): araç varsa (Search Console bağlantısı veya kullanıcının Google oturumu açık tarayıcı) sitemap.xml ve video-sitemap.xml yeniden gönderilir; "Sayfalar" raporundan dizine eklenen / eklenmeyen sayısı ve nedenleri okunup rapora yazılır; yeni sayfalar için URL denetimi. Yalnız okuma ve sitemap gönderimi; mülk ayarı, kullanıcı/izin, kaldırma isteği değiştirilmez.
+- IndexNow (Bing/Yandex): anahtar dosyası kökte (`4ef9e5406a671a56bb9318b1c82d6195.txt`). Sitemap'teki tüm URL'ler (ve değişenler) api.indexnow.org'a POST edilir. 26 Ara: oturumun ağ ayarı api.indexnow.org'u engelledi (HTTP 403, connect_rejected) → yapılamadı.
+- 26 Ara durumu: zamanlanmış görev bulutta, tarayıcı ve Search Console bağlantısı yok → sitemap yeniden gönderimi ve dizin kontrolü DOĞRULANAMADI. Engeli kaldıracak tek kullanıcı adımı raporda yazılır (bkz. Sizden gereken).
 
 ## TASARIM KURALI (26.11.2026, kullanıcı kararı)
 
@@ -147,7 +155,6 @@ Gerekirse site tasarımı komple değiştirilebilir; ancak Google görünürlü�
 - Gerçek müşteri yorumları / adı verilebilir referanslar (onaylı metin olarak) — bilgi bekleniyor.
 - Çalışma günleri (şemaya `openingHoursSpecification` için) — bilgi bekleniyor.
 - Ofis koordinatı (şemaya `geo` için) — bilgi bekleniyor.
-- Google Search Console indeks kontrolü ve sitemap gönderimi — kullanıcı işi.
 - odermimarlik.com.tr için sunucu tarafı 301 — kullanıcı işi (alan adı sağlayıcısı/Cloudflare).
 
 ## Kullanıcının verdiği bilgiler
@@ -236,10 +243,11 @@ Balkan (haftanın dili, ABD tabanlı arama aracı):
 
 ## Sonraki turun önceliği
 
-0. Rehber/blog: her tur en fazla 1 yeni yazı önerisi (yalnız genel bilgi; rakam/iddia yok). Bing Webmaster Tools doğrulaması kullanıcı işi; IndexNow anahtar dosyası kökte.
+0. Rehber/blog: her tur en fazla 1 yeni yazı önerisi (yalnız genel bilgi; rakam/iddia yok). Search Console ve IndexNow: aşağıdaki bölüm.
 
 1. Bu turun PR durumu: birleştiyse yayın sha'sını ve /hr/odabir-podnih-obloga/ sayfasını canlıda doğrula; birleşmediyse dalı main ile güncelle.
 2. 2027'ye girildiyse BEKLEYEN 13 (telif yılı) zorunlu.
+2b. Search Console + IndexNow bölümünü uygula (araç/ağ izni varsa yap, yoksa DOĞRULANAMADI ve engeli yaz).
 3. Balkan 6. hafta: sl çevirisi (/sl/<yerel-slug>/).
 3. BEKLEYEN 9–10 için kullanıcı yanıtı geldiyse uygula.
 4. Regresyon sayımı (llms.txt ↔ sitemap dahil) ve görünürlük gözlemi.
