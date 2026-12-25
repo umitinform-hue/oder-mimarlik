@@ -14,7 +14,7 @@ SITE = "https://odermimarlik.com/"
 ORG = {"@type": "Organization", "name": "Öder Mimarlık", "url": SITE,
        "logo": SITE + "assets/logo/oder-yapi-mimarlik-mobilya-v2.webp",
        "parentOrganization": {"@type": "Organization", "name": "ÖDER GROUP", "url": "https://www.odergroup.com.tr"}}
-T = {
+T_ALL = {
  "tr": dict(wa="https://wa.me/905345472239?text=Merhaba%2C%20proje%20hizmeti%20i%C3%A7in%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum.", home="Ana sayfa", home_href="",
             label={"rehber": "Rehberler", "blog": "Blog"}, eyebrow={"rehber": "REHBER", "blog": "BLOG"}, nav=[("rehber/", "Rehberler"), ("blog/", "Blog")],
             nav_cta="Proje görüşmesi başlat ↗", brand="Öder Mimarlık ana sayfa", crumbs="Sayfa yolu", pub="Yayın", short="Kısa cevap", toc="İçindekiler",
@@ -34,7 +34,45 @@ T = {
             rel="Related pages", oth="More guides", rail_label="Quick contact", rail="Planning a project?", call="Call",
             foot1="© 2026 Öder Mimarlık · Öder Mimarlık is a brand of ÖDER GROUP.", hours="Office hours 09:00–18:00 (GMT+3)",
             foot_links=[("en/guides/", "Guides"), ("en/exhibition-stand-design-istanbul/", "Exhibition stand design"), ("en/interior-design-furniture/", "Interior design & custom furniture")], locale="en_GB"),
-}[LANG]
+ "bg": dict(wa="https://wa.me/905345472239", home='Начало', home_href="bg/",
+            label={'bg/rakovodstva': 'Ръководства'}, eyebrow={'bg/rakovodstva': 'РЪКОВОДСТВО'}, nav=[('bg/izlozhbeni-shtandove/', 'Изложбени щандове')],
+            nav_cta='Заявете оферта ↗', brand='Öder Mimarlık начало', crumbs='Навигация', pub='Публикувано', short='Кратък отговор', toc='Съдържание',
+            faq='Често задавани въпроси', src='Източници', src_intro='Събрано от посочените по-долу официални и експертни източници към {d}.',
+            cta_h='Нека планираме вашия проект', cta_p='Посочете държава и град, вида на проекта и приблизителния размер; ще ви изпратим първи план и следващите стъпки.',
+            cta_wa='Пишете ни в WhatsApp ↗', cta_tel='Обадете се: +90 534 547 22 39', cta_form='Към формата за оферта ↗', form="bg/izlozhbeni-shtandove/#teklif",
+            rel='Свързани страници', oth='Още ръководства', rail_label='Бърз контакт', rail='Планирате проект?', call='Обаждане',
+            foot1='© 2026 Öder Mimarlık · Öder Mimarlık е марка на ÖDER GROUP.', hours='Работно време 09:00–18:00 (GMT+3)',
+            foot_links=[('bg/izlozhbeni-shtandove/', 'Изложбени щандове'), ("en/guides/", "Guides (EN)")], locale="bg_BG"),
+ "ro": dict(wa="https://wa.me/905345472239", home='Acasă', home_href="ro/",
+            label={'ro/ghiduri': 'Ghiduri'}, eyebrow={'ro/ghiduri': 'GHID'}, nav=[('ro/standuri-expozitionale/', 'Standuri expoziționale')],
+            nav_cta='Solicitați ofertă ↗', brand='Öder Mimarlık acasă', crumbs='Navigare', pub='Publicat', short='Răspuns scurt', toc='Cuprins',
+            faq='Întrebări frecvente', src='Surse', src_intro='Compilat din sursele oficiale și de specialitate de mai jos, la data de {d}.',
+            cta_h='Să planificăm proiectul dumneavoastră', cta_p='Indicați țara și orașul, tipul proiectului și dimensiunea aproximativă; vă trimitem un prim plan și pașii următori.',
+            cta_wa='Scrieți-ne pe WhatsApp ↗', cta_tel='Sunați: +90 534 547 22 39', cta_form='Mergeți la formularul de ofertă ↗', form="ro/standuri-expozitionale/#teklif",
+            rel='Pagini conexe', oth='Alte ghiduri', rail_label='Contact rapid', rail='Planificați un proiect?', call='Sunați',
+            foot1='© 2026 Öder Mimarlık · Öder Mimarlık este o marcă ÖDER GROUP.', hours='Program 09:00–18:00 (GMT+3)',
+            foot_links=[('ro/standuri-expozitionale/', 'Standuri expoziționale'), ("en/guides/", "Guides (EN)")], locale="ro_RO"),
+ "sr": dict(wa="https://wa.me/905345472239", home='Početna', home_href="sr/",
+            label={'sr/vodici': 'Vodiči'}, eyebrow={'sr/vodici': 'VODIČ'}, nav=[('sr/sajamski-standovi/', 'Sajamski standovi')],
+            nav_cta='Zatražite ponudu ↗', brand='Öder Mimarlık početna', crumbs='Navigacija', pub='Objavljeno', short='Kratak odgovor', toc='Sadržaj',
+            faq='Česta pitanja', src='Izvori', src_intro='Sastavljeno iz zvaničnih i stručnih izvora navedenih ispod, zaključno sa {d}.',
+            cta_h='Isplanirajmo vaš projekat', cta_p='Navedite državu i grad, vrstu projekta i približnu veličinu; poslaćemo vam prvi plan i sledeće korake.',
+            cta_wa='Pišite nam na WhatsApp ↗', cta_tel='Pozovite: +90 534 547 22 39', cta_form='Idite na formular za ponudu ↗', form="sr/sajamski-standovi/#teklif",
+            rel='Povezane stranice', oth='Još vodiča', rail_label='Brzi kontakt', rail='Planirate projekat?', call='Pozovite',
+            foot1='© 2026 Öder Mimarlık · Öder Mimarlık je brend kompanije ÖDER GROUP.', hours='Radno vreme 09:00–18:00 (GMT+3)',
+            foot_links=[('sr/sajamski-standovi/', 'Sajamski standovi'), ("en/guides/", "Guides (EN)")], locale="sr_RS"),
+ "hr": dict(wa="https://wa.me/905345472239", home='Početna', home_href="hr/",
+            label={'hr/vodici': 'Vodiči'}, eyebrow={'hr/vodici': 'VODIČ'}, nav=[('hr/sajamski-standovi/', 'Sajamski štandovi')],
+            nav_cta='Zatražite ponudu ↗', brand='Öder Mimarlık početna', crumbs='Navigacija', pub='Objavljeno', short='Kratki odgovor', toc='Sadržaj',
+            faq='Česta pitanja', src='Izvori', src_intro='Sastavljeno iz službenih i stručnih izvora navedenih u nastavku, zaključno s {d}.',
+            cta_h='Isplanirajmo vaš projekt', cta_p='Navedite državu i grad, vrstu projekta i približnu veličinu; poslat ćemo vam prvi plan i sljedeće korake.',
+            cta_wa='Pišite nam na WhatsApp ↗', cta_tel='Nazovite: +90 534 547 22 39', cta_form='Idite na obrazac za ponudu ↗', form="hr/sajamski-standovi/#teklif",
+            rel='Povezane stranice', oth='Još vodiča', rail_label='Brzi kontakt', rail='Planirate projekt?', call='Nazovite',
+            foot1='© 2026 Öder Mimarlık · Öder Mimarlık je brand tvrtke ÖDER GROUP.', hours='Radno vrijeme 09:00–18:00 (GMT+3)',
+            foot_links=[('hr/sajamski-standovi/', 'Sajamski štandovi'), ("en/guides/", "Guides (EN)")], locale="hr_HR"),
+}
+
+T = T_ALL[LANG]
 WA = T["wa"]
 e = html.escape
 
@@ -44,6 +82,7 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 def page(a, others):
+    LANG = a.get("lang", globals()["LANG"]); T = T_ALL[LANG]; WA = T["wa"]
     sec = a["section"]; url = f"{SITE}{sec}/{a['slug']}/"
     up = "../" * (sec.count("/") + 2)  # sayfa klasöründen site köküne
     label = T["label"][sec]; eyebrow = T["eyebrow"][sec]
@@ -77,7 +116,9 @@ def page(a, others):
     faqh = "".join(f"<details><summary>{e(q)}</summary><p>{e(ans)}</p></details>" for q, ans in a["faq"])
     lk = lambda h: h if h.startswith("../") else up + h
     rel = "".join(f'<li><a href="{lk(h)}">{e(t)}</a></li>' for h, t in a["links"])
+    others = [o for o in others if o.get("lang", globals()["LANG"]) == LANG]
     oth = "".join(f'<li><a href="{up}{o["section"]}/{o["slug"]}/">{e(o["title"])}</a></li>' for o in others)
+    othbox = f'<div><h2>{T["oth"]}</h2><ul>{oth}</ul></div>' if oth else ""
     navl = "".join(f'<a href="{up}{h}">{e(t)}</a>' for h, t in T["nav"])
     footl = " · ".join(f'<a href="{up}{h}">{e(t)}</a>' for h, t in T["foot_links"])
     hero = up + a["image"]
@@ -127,7 +168,7 @@ def page(a, others):
 <section class="article-cta"><h2>{T["cta_h"]}</h2><p>{T["cta_p"]}</p><a class="button" href="{WA}" data-cta="article_whatsapp">{T["cta_wa"]}</a> <a class="button button-line" href="tel:+905345472239">{T["cta_tel"]}</a> <a class="button button-line" href="{up}{T["form"]}" data-cta="article_form">{T["cta_form"]}</a></section>
 <section id="sss" class="article-faq"><h2>{T["faq"]}</h2>{faqh}</section>
 {src}
-<section class="article-links"><div><h2>{T["rel"]}</h2><ul>{rel}</ul></div><div><h2>{T["oth"]}</h2><ul>{oth}</ul></div></section>
+<section class="article-links"><div><h2>{T["rel"]}</h2><ul>{rel}</ul></div>{othbox}</section>
 </article></main>
 <footer class="service-footer">
 <p>{T["foot1"]}</p>
