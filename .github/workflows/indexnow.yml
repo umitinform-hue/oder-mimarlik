@@ -1,0 +1,43 @@
+name: IndexNow bildirimi
+
+# Her yayında (main'e push) değişen sayfaları Bing/Yandex'e IndexNow ile bildirir.
+# Elle çalıştırınca (Actions > IndexNow bildirimi > Run workflow) "all" seçilirse
+# site haritasındaki tüm adresler gönderilir.
+# Google IndexNow kullanmaz; Google için site haritası Search Console'da kayıtlı.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'changed = son commit, all = tüm site haritası'
+        required: true
+        default: changed
+        type: choice
+        options: [changed, all]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # GitHub Pages yayını bitmeden bildirilirse arama motoru eski sayfayı görebilir.
+      - name: Yayının tamamlanmasını bekle
+        run: sleep 120
+
+      - name: Değişen sayfaları bildir
+        if: github.event_name == 'push' || inputs.scope == 'changed'
+        run: python3 scripts/indexnow_notify.py --changed "${{ github.event.before || 'HEAD~1' }}" "${{ github.sha }}"
+
+      - name: Tüm site haritasını bildir
+        if: github.event_name == 'workflow_dispatch' && inputs.scope == 'all'
+        run: python3 scripts/indexnow_notify.py --all
