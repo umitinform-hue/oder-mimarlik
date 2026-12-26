@@ -81,7 +81,7 @@ ARTICLES = [
   ("Messe Frankfurt – Factsheet: stand construction approval 2026", "https://iffa.messefrankfurt.com/content/dam/messefrankfurt-redaktion/corporate/documents/en/services/technical-information/factsheet-stand-construction-authorisation-2026.pdf"),
   ("Messe München – Technical exhibitor service", "https://messe-muenchen.de/en/services/trade-fair-participation/technical-exhibitor-service/"),
  ],
- "alternates": [("tr", "rehber/avrupa-fuar-standi-kurallari/"), ("en", "en/guides/exhibition-stand-rules-in-europe/")],
+ "alternates": [("tr", "rehber/avrupa-fuar-standi-kurallari/"), ("en", "en/guides/exhibition-stand-rules-in-europe/"), ("bg", "bg/rakovodstva/pravila-za-izlozhbeni-shtandove-v-evropa/"), ("ro", "ro/ghiduri/reguli-standuri-expozitionale-europa/"), ("sr", "sr/vodici/pravila-za-sajamske-standove-u-evropi/"), ("hr", "hr/vodici/pravila-za-sajamske-standove-u-europi/"), ("x-default", "en/guides/exhibition-stand-rules-in-europe/")],
  "links": [("en/exhibition-stand-design-istanbul/", "Exhibition stand design & build"), ("en/guides/ata-carnet-for-trade-fair-goods/", "ATA carnet for trade fair goods"), ("rehber/avrupa-fuar-standi-kurallari/", "Türkçe sürüm")],
 },
 {
