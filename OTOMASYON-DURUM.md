@@ -89,6 +89,8 @@ Tur 10 (24 Ara, zamanlanmış): SEO teknik İyi; içerik Orta → Orta+ (17–23
 | — | /rehber/ ↔ /en/guides/ hreflang karşılıklı değildi; 7 TR↔EN rehber sayfasında x-default yoktu (PR #31–#32 ile gelmişti) | 24 Ara tur 10, `otomasyon/seo-aio-cro-2026-12-24` | karşılıksız 1 → 0; x-default eksik 7 → 0; scripts/build_articles.py artık x-default ekliyor (üretici çıktısı = dosyalar) |
 | — | HTML hreflang'ı olup sitemap'te xhtml:link alternatifi olmayan URL (TR fuar standı 9 Ara'dan beri + 8 yeni rehber URL'si) | aynı | 9 → 0 |
 | — | /en/guides/ ve 2 EN rehberde description >160 | aynı | 164–168 → 143–154 (sayfa, og, Article, hub kartı, llms.txt, üretici veri) |
+| — | Balkan modülü 5. hafta (hr) | 26 Ara (sohbetten, "devam et"), `otomasyon/balkan-hr-2026-12-26` | /hr/planiranje-izlaganja-u-trgovini-i-showroomu/ (/rehber/magaza-showroom-teshir-planlama/ çevirisi); sitemap 74 → 75; hreflang tr-TR ↔ hr-HR + x-default (TR rehberde 0 → 3); hr ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 75/75 |
+| — | Canlı doğrulama tur 10 (26 Ara, WebFetch izinle) | — | /sr/vodic-za-pripremu-sajamskog-standa/ canlıda: title, H1, tel + WhatsApp, 3 SSS; sitemap'te sr alternatifleri ve TR fuar kümesinde 13 alternatif |
 | — | Balkan modülü 4. hafta (sr) | aynı | /sr/vodic-za-pripremu-sajamskog-standa/ (/rehber/fuar-standi-hazirlik/ çevirisi); sitemap 73 → 74; hreflang tr-TR ↔ sr-RS + x-default (TR rehberde 0 → 3); sr ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 74/74 |
 | — | Balkan modülü 3. hafta (ro) | 17 Ara tur 9, `otomasyon/seo-aio-cro-2026-12-17` | /ro/ghid-alegerea-dulapurilor-de-bucatarie/ (/rehber/mutfak-dolabi-secimi/ çevirisi); sitemap 57 → 58; hreflang tr-TR ↔ ro-RO + x-default (TR rehberde hreflang 0 → 3); ro ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 57/57 → 58/58 |
 
@@ -108,9 +110,9 @@ Haftalık Balkan modülü (zamanlanmış görev her turda uygular):
 3. Görünürlük gözlemi: WebSearch ile haftanın dilinde 2 sorgu (ör. "интериорен дизайн мебели по поръчка", "εσωτερική αρχιτεκτονική έπιπλα κατά παραγγελία"); odermimarlik.com çıktı mı not et (arama aracının ABD tabanlı olduğunu belirt).
 4. Kullanıcıdan gereken (raporda): Search Console'da odermimarlik.com mülkü + sitemap gönderimi; Bing Webmaster Tools (IndexNow anahtarı mevcut); ülkelerde gerçek iş ortağı/proje/yorum varsa bilgi.
 
-Yayınlananlar: bg (3 Ara, /bg/mebeli-po-porachka-ili-gotovi-mebeli/); el (10 Ara, /el/epipla-kata-paraggelia-i-etoima-epipla/); ro (17 Ara, /ro/ghid-alegerea-dulapurilor-de-bucatarie/); sr (24 Ara, /sr/vodic-za-pripremu-sajamskog-standa/).
+Yayınlananlar: bg (3 Ara, /bg/mebeli-po-porachka-ili-gotovi-mebeli/); el (10 Ara, /el/epipla-kata-paraggelia-i-etoima-epipla/); ro (17 Ara, /ro/ghid-alegerea-dulapurilor-de-bucatarie/); sr (24 Ara, /sr/vodic-za-pripremu-sajamskog-standa/); hr (26 Ara, /hr/planiranje-izlaganja-u-trgovini-i-showroomu/; Ümit'in "devam et" talebiyle tur dışı, sohbetten).
 
-Sıradaki yayın: 5. hafta hr (öneri: /blog/zemin-kaplamasi-secimi/ veya /rehber/magaza-showroom-teshir-planlama/ çevirisi; hr-HR).
+Sıradaki yayın: 6. hafta sl (öneri: /blog/zemin-kaplamasi-secimi/ veya /blog/kucuk-ev-dekorasyonu/ çevirisi; sl-SI).
 
 ## TASARIM KURALI (26.11.2026, kullanıcı kararı)
 
@@ -230,6 +232,6 @@ Balkan (haftanın dili, ABD tabanlı arama aracı):
 0. Rehber/blog: her tur en fazla 1 yeni yazı önerisi (yalnız genel bilgi; rakam/iddia yok). Bing Webmaster Tools doğrulaması kullanıcı işi; IndexNow anahtar dosyası kökte.
 
 1. Bu turun PR durumu: birleştiyse yayın sha'sını ve /sr/ çeviri sayfasını doğrula; birleşmediyse dalı main ile güncelle.
-2. Balkan 5. hafta: hr çevirisi (/hr/<yerel-slug>/).
+2. Balkan 6. hafta: sl çevirisi (/sl/<yerel-slug>/); hr 26 Ara'da yayınlandı.
 3. BEKLEYEN 9–10 için kullanıcı yanıtı geldiyse uygula.
 4. Regresyon sayımı (llms.txt ↔ sitemap dahil) ve görünürlük gözlemi.
