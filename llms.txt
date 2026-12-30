@@ -73,6 +73,7 @@ Tasarım, özel üretim ve uygulama birlikte ya da ayrı ayrı görüşülebilir
 ## Ülke / dil hizmet sayfaları (Balkanlar)
 
 - [Interior design and custom furniture for projects in the Balkans](https://odermimarlik.com/en/interior-design-furniture/) — en
+- [Belsőépítészet és egyedi bútor magyarországi projektekhez](https://odermimarlik.com/hu/) — hu-HU
 - [Интериорен дизайн и мебели по поръчка за проекти в България](https://odermimarlik.com/bg/interioren-dizain-mebeli/) — bg-BG
 - [Design interior și mobilier la comandă pentru proiecte în România](https://odermimarlik.com/ro/design-interior-mobilier/) — ro-RO
 - [Dizajn enterijera i nameštaj po meri za projekte u Srbiji](https://odermimarlik.com/sr/enterijer-namestaj/) — sr-RS
