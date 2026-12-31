@@ -1,6 +1,6 @@
 # Öder Mimarlık — Otomasyon Durumu (SEO / AIO / CRO)
 
-Son doğrulama tarihi: 26 Aralık 2026 (tur 11, zamanlanmış görev; elle tetiklendi)
+Son doğrulama tarihi: 31 Aralık 2026 (tur 12, zamanlanmış görev)
 Kaynak depo: umitinform-hue/oder-mimarlik (yayın: GitHub Pages, `main`)
 
 ## Durum
@@ -29,6 +29,8 @@ Tur 9 (17 Ara, zamanlanmış): SEO teknik İyi; içerik Orta; AIO İyi; CRO İyi
 Tur 10 (24 Ara, zamanlanmış): SEO teknik İyi; içerik Orta → Orta+ (17–23 Ara arasında başka oturumların PR #27–#32'si: showroom projelendirme, 6 rehber/blog, 2 Balkan/Avrupa yazısı, 2 fuar/ATA rehberi, /en/guides/ + 4 EN rehber; sitemap 58 → 73); AIO İyi; CRO İyi−. Açık KRİTİK: 0. Regresyon (eski bulgu geri gelmedi): 0 — 73 sayfa main'de; canonical, sitemap 73/73, H1, JSON-LD, NAP, FAQ eşleşmesi, GTM 73/73, kvkk_consent (12 ana/dil + 12 fuar + showroom), Formspree script.js'te 1, llms.txt 73/73, kırık iç link 0, aynı title/description 0. Yeni sayfalardan gelen UYARI'lar (hreflang/x-default/sitemap alternatifi/description) bu turda düzeltildi. Açık PR yoktu. Bu turun dalı: `otomasyon/seo-aio-cro-2026-12-24`.
 
 Tur 11 (26 Ara, zamanlanmış; elle tetiklendi): SEO teknik İyi; içerik Orta+; AIO İyi; CRO İyi−. Açık KRİTİK: 0. Regresyon: 0 — 74 sayfa main'de (sitemap 74/74, canonical, H1, title/description uzunluk ve tekillik, JSON-LD, NAP, FAQ eşleşmesi, hreflang karşılıklılığı + HTML↔sitemap alternatifleri, x-default, GTM 74/74, Formspree script.js'te 1, llms.txt 74/74, kırık iç link 0, alt eksik 0, 150 KB+ img referansı 0). PR #33 24 Ara'da birleşti (deploy c5a87c7); /sr/ çeviri sayfası canlıda WebFetch ile doğrulandı (H1, telefon, WhatsApp, 3 SSS). Açık PR yoktu. Bu turun dalı: `otomasyon/seo-aio-cro-2026-12-26`.
+
+Tur 12 (31 Ara, zamanlanmış): SEO teknik İyi; içerik Orta+; AIO İyi; CRO İyi−. Açık KRİTİK: 1 bulundu ve bu turda düzeltildi (bölge görseli srcset'inde olmayan `serkan-025-960.webp`; 8 Ara PR #21'den beri 12 ana/dil sayfasında masaüstü/yüksek DPR'de kırık görsel — önceki turların kırık link testi srcset'i taramıyordu). Eski bulguların regresyonu: 0 — 84 sayfa main'de (sitemap 84/84, canonical, H1, JSON-LD 292 blok, NAP, FAQ eşleşmesi 76 FAQPage, hreflang karşılıklılığı, GTM 84/84, Formspree script.js'te 1, llms.txt 84/84, alt eksik 0, 150 KB+ img 0). 26–30 Ara arasında başka oturumların PR #36 (fuar kuralları rehberi bg/ro/sr/hr + 4 hub), #37 (IndexNow GitHub Actions), #39 (/hu/ Macarca sayfa) birleşti; bunlardan gelen UYARI'lar (4 hub'da og yok, hr↔sr aynı title, ro description 166, 6 URL sitemap alternatifi eksik, /hu/ görünür iç linksiz) bu turda düzeltildi. Açık PR yoktu. Bu turun dalı: `otomasyon/seo-aio-cro-2026-12-31`.
 
 ## TAMAMLANDI
 
@@ -93,6 +95,13 @@ Tur 11 (26 Ara, zamanlanmış; elle tetiklendi): SEO teknik İyi; içerik Orta+;
 | — | /en/guides/ ve 2 EN rehberde description >160 | aynı | 164–168 → 143–154 (sayfa, og, Article, hub kartı, llms.txt, üretici veri) |
 | — | Balkan modülü 4. hafta (sr) | aynı | /sr/vodic-za-pripremu-sajamskog-standa/ (/rehber/fuar-standi-hazirlik/ çevirisi); sitemap 73 → 74; hreflang tr-TR ↔ sr-RS + x-default (TR rehberde 0 → 3); sr ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 74/74 |
 | — | Balkan modülü 5. hafta (hr) | 26 Ara tur 11, `otomasyon/seo-aio-cro-2026-12-26` | /hr/odabir-podnih-obloga/ (/blog/zemin-kaplamasi-secimi/ çevirisi); sitemap 74 → 75; hreflang tr-TR ↔ hr-HR + x-default (TR blogda 0 → 3); hr ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 75/75 |
+| — | KRİTİK: bölge görseli srcset'inde olmayan 960w dosyası (serkan-025-960.webp, kaynak 736 px) | 31 Ara tur 12, `otomasyon/seo-aio-cro-2026-12-31` | referans 12 → 0 (mevcut 736w WebP); Playwright 1366 px DPR2: main BROKEN + 2×404 → dal yüklendi, 404 0 |
+| — | 11 dil ana sayfasında WhatsApp hazır mesajı Türkçe | aynı | Türkçe hazır mesaj 22 → 0 (her dilde yerel mesaj) |
+| — | bg/ro/sr/hr rehber hub'larında Open Graph yok; hr ↔ sr aynı title | aynı | og eksik 4 → 0; aynı title 2 → 0 |
+| — | ro fuar kuralları rehberi description 166 | aynı | 149 (sayfa, hub kartı, llms.txt, üretici veri) |
+| — | 7 dilli fuar kuralları kümesinde sitemap alternatifi HTML ile uyuşmuyor | aynı | 6 → 0; build_articles.py yeni girdilere alternatif yazıyor (geçici kopyada doğrulandı) |
+| — | /hu/ görünür iç bağlantısız (yalnız hreflang) | aynı | 0 → 1 (EN ülke sayfası altbilgisi) |
+| — | Balkan modülü 6. hafta (sl) | aynı | /sl/dekoracija-majhnega-doma/ (/blog/kucuk-ev-dekorasyonu/ çevirisi); sitemap 84 → 85; hreflang tr-TR ↔ sl-SI + x-default (TR blogda 0 → 3); sl ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 85/85 |
 | — | Balkan modülü 3. hafta (ro) | 17 Ara tur 9, `otomasyon/seo-aio-cro-2026-12-17` | /ro/ghid-alegerea-dulapurilor-de-bucatarie/ (/rehber/mutfak-dolabi-secimi/ çevirisi); sitemap 57 → 58; hreflang tr-TR ↔ ro-RO + x-default (TR rehberde hreflang 0 → 3); ro ülke ve dil ana sayfasından iç link 0 → 2; llms.txt 57/57 → 58/58 |
 
 ## BALKAN GÖRÜNÜRLÜK PLANI (27.11.2026, Ümit'in talebi: "sitenin ilgili dilleri olan Balkan ülkelerinde görünmesini sağlayacak sistem")
@@ -111,9 +120,11 @@ Haftalık Balkan modülü (zamanlanmış görev her turda uygular):
 3. Görünürlük gözlemi: WebSearch ile haftanın dilinde 2 sorgu (ör. "интериорен дизайн мебели по поръчка", "εσωτερική αρχιτεκτονική έπιπλα κατά παραγγελία"); odermimarlik.com çıktı mı not et (arama aracının ABD tabanlı olduğunu belirt).
 4. Search Console / Bing: otomasyon işi (aşağıdaki "Search Console ve IndexNow" bölümü). Kullanıcıdan yalnız ülkelerde gerçek iş ortağı/proje/yorum varsa bilgi.
 
-Yayınlananlar: bg (3 Ara, /bg/mebeli-po-porachka-ili-gotovi-mebeli/); el (10 Ara, /el/epipla-kata-paraggelia-i-etoima-epipla/); ro (17 Ara, /ro/ghid-alegerea-dulapurilor-de-bucatarie/); sr (24 Ara, /sr/vodic-za-pripremu-sajamskog-standa/); hr (26 Ara, /hr/odabir-podnih-obloga/).
+Yayınlananlar: bg (3 Ara, /bg/mebeli-po-porachka-ili-gotovi-mebeli/); el (10 Ara, /el/epipla-kata-paraggelia-i-etoima-epipla/); ro (17 Ara, /ro/ghid-alegerea-dulapurilor-de-bucatarie/); sr (24 Ara, /sr/vodic-za-pripremu-sajamskog-standa/); hr (26 Ara, /hr/odabir-podnih-obloga/); sl (31 Ara, /sl/dekoracija-majhnega-doma/).
 
-Sıradaki yayın: 6. hafta sl (öneri: /blog/kucuk-ev-dekorasyonu/ veya /rehber/magaza-showroom-teshir-planlama/ çevirisi; sl-SI).
+Sıradaki yayın: 7. hafta sq (öneri: /blog/olcuye-ozel-mobilya-mi-hazir-mobilya-mi/ veya /rehber/magaza-showroom-teshir-planlama/ çevirisi; sq-AL).
+
+Not: /hu/ (Macarca, 30 Ara, başka oturum) planın 11 dil sırasında yok; regresyon sayımına dahil, haftalık çeviri sırasına eklenmedi (kullanıcı isterse eklenir).
 
 ## Search Console ve IndexNow (26.12.2026, Ümit: "bunların hepsini sen yapacaksın")
 
@@ -121,6 +132,7 @@ Sıradaki yayın: 6. hafta sl (öneri: /blog/kucuk-ev-dekorasyonu/ veya /rehber/
 - Riskli olan Search Console değil, Öder Mimarlık için ayrı Google İşletme Profili açmaktır (mükerrer profil; GBP-ODER-MIMARLIK-BAGIMSIZ-MARKA-PLANI.md). Ayrı profil açılmaz; paylaşımlar ÖDER GROUP profilinden (kullanıcı kararı).
 - Her turun işi (otomasyon yapar): araç varsa (Search Console bağlantısı veya kullanıcının Google oturumu açık tarayıcı) sitemap.xml ve video-sitemap.xml yeniden gönderilir; "Sayfalar" raporundan dizine eklenen / eklenmeyen sayısı ve nedenleri okunup rapora yazılır; yeni sayfalar için URL denetimi. Yalnız okuma ve sitemap gönderimi; mülk ayarı, kullanıcı/izin, kaldırma isteği değiştirilmez.
 - IndexNow (Bing/Yandex): anahtar dosyası kökte (`4ef9e5406a671a56bb9318b1c82d6195.txt`). Sitemap'teki tüm URL'ler (ve değişenler) api.indexnow.org'a POST edilir. 26 Ara: oturumun ağ ayarı api.indexnow.org'u engelledi (HTTP 403, connect_rejected) → yapılamadı.
+- 31 Ara: IndexNow GitHub Actions iş akışı (PR #37) çalışıyor: 26 Ara ve 30 Ara yayınlarında 2/2 başarılı; 30 Ara günlüğü "IndexNow: 12 adres gönderildi, HTTP 200". Otomasyon oturumunun ağ engeli artık önemli değil.
 - 26 Ara durumu: zamanlanmış görev bulutta, tarayıcı ve Search Console bağlantısı yok → sitemap yeniden gönderimi ve dizin kontrolü DOĞRULANAMADI. Engeli kaldıracak tek kullanıcı adımı raporda yazılır (bkz. Sizden gereken).
 
 ## TASARIM KURALI (26.11.2026, kullanıcı kararı)
@@ -145,7 +157,7 @@ Gerekirse site tasarımı komple değiştirilebilir; ancak Google görünürlü�
 4. **BİLGİ – `locale-content.js` hiçbir sayfada yüklenmiyor** (ölü dosya). Silme yasak olduğundan dokunulmadı.
 11. **BİLGİ – 2027 fuar tarihleri** (/rehber/avrupa-ve-balkan-mobilya-fuarlari-2027/ ve EN eşi; başka oturumun yazısı, kaynak bağlantılı) otomasyon tarafından DOĞRULANAMADI (24 Ara arama sonuçları tarih göstermedi); fuar organizatörü tarih değiştirirse yazı güncellenmeli.
 12. **UYARI – Büyük JPG'ler bilinçli kullanımda:** og:image (oder-mutfak-montaj-saha.jpg, 251 KB) ve "büyük görseli aç" bağlantıları (originals/serkan-018.jpeg, serkan-061.jpg); sayfa içi img'ler WebP. Değiştirilmedi.
-13. **UYARI – Telif yılı (bekliyor: 1 tur):** 61 görünür geçişte sabit "© 2026" (13 sayfada yıl betikle yazılıyor). 2027'ye girince ilk turda tek Python betiğiyle "© 2027" yapılacak (üretici betiklerdeki yıl da); 26 Ara'da hâlâ doğru olduğu için değiştirilmedi.
+13. **UYARI – Telif yılı (bekliyor: 2 tur; 7 Oca turunda ZORUNLU):** 72 görünür geçişte (31 Ara sayımı; 26 Ara'da 61) sabit "© 2026" (13 sayfada yıl betikle yazılıyor). 2027'ye girince ilk turda tek Python betiğiyle "© 2027" yapılacak (üretici betiklerdeki yıl da); 26 Ara ve 31 Ara'da hâlâ doğru olduğu için değiştirilmedi; 1–6 Ocak arası sitede "© 2026" kalır.
 5. **BİLGİ – Hizmet sayfası KAPSAM video açıklamaları** (ör. çocuk odası sayfasında "Ahşap sergileme nişleri ve raflar") sayfa konusuyla uyuşmuyor; video dosyası doğrulanmadan değiştirilmedi.
 
 ## KULLANICI KARARI BEKLEYEN
@@ -180,15 +192,15 @@ Gerekirse site tasarımı komple değiştirilebilir; ancak Google görünürlü�
 
 ## Görünürlük gözlemi (ABD tabanlı arama aracı; sıralama değil)
 
-| Sorgu | 18 Kas (tur 2) | 19 Kas | 26 Kas | 3 Ara | 10 Ara | 17 Ara | 24 Ara | 26 Ara |
+| Sorgu | 19 Kas | 26 Kas | 3 Ara | 10 Ara | 17 Ara | 24 Ara | 26 Ara | 31 Ara |
 |---|---|---|---|---|---|---|---|---|
-| Öder Mimarlık | çıkmadı | çıkmadı | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) |
-| Oder Mimarlık Ataşehir | çıkmadı | çıkmadı | çıkmadı (armut.com) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) |
-| odermimarlik.com | — | — | — | — | — | çıkmadı (site: sorgusu 0 sonuç) | — | — |
-| ölçüye özel mobilya Ataşehir | çıkmadı (armut.com ağırlıklı) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) |
+| Öder Mimarlık | çıkmadı | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri) | çıkmadı (yabancı mimarlık dizinleri, propertyturkey.com) |
+| Oder Mimarlık Ataşehir | çıkmadı | çıkmadı (armut.com) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) | çıkmadı (armut.com, ArchDaily) |
+| odermimarlik.com | — | — | — | — | çıkmadı (site: sorgusu 0 sonuç) | — | — | — |
+| ölçüye özel mobilya Ataşehir | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) |
 | mutfak dolabı tasarımı İstanbul | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) | çıkmadı (pazar yerleri, armut.com) |
-| fuar standı tasarımı İstanbul | çıkmadı (expoassist.net, stand firmaları) | çıkmadı (expoassist.net) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, behance, maverickframe.com) | çıkmadı (expoassist.net, behance, maverickframe.com) |
-| iç mimarlık firması Ataşehir | çıkmadı (armut.com ağırlıklı) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com, firmasec.com) | çıkmadı (armut.com, firmasec.com) |
+| fuar standı tasarımı İstanbul | çıkmadı (expoassist.net) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, firmasec.com) | çıkmadı (expoassist.net, behance, maverickframe.com) | çıkmadı (expoassist.net, behance, maverickframe.com) | çıkmadı (expoassist.net, behance, maverickframe.com) |
+| iç mimarlık firması Ataşehir | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com) | çıkmadı (armut.com, firmasec.com) | çıkmadı (armut.com, firmasec.com) | çıkmadı (armut.com, firmasec.com) |
 
 Balkan (haftanın dili, ABD tabanlı arama aracı):
 
@@ -204,6 +216,8 @@ Balkan (haftanın dili, ABD tabanlı arama aracı):
 | nameštaj po meri dizajn enterijera Srbija firma iz Turske (24 Ara, sr) | çıkmadı (planplus.rs, biznis.rs, een.ec.europa.eu) |
 | odabir podnih obloga parket laminat keramika vinil (26 Ara, hr) | çıkmadı (novilist.hr, kurir.rs, siol.net, merkur.si) |
 | dizajn interijera namještaj po mjeri Hrvatska tvrtka iz Turske (26 Ara, hr) | çıkmadı (emajstor.hr, een.ec.europa.eu) |
+| dekoracija majhnega doma ideje pohištvo po meri (31 Ara, sl) | çıkmadı (svet24.si, the-slovenia.com) |
+| notranje oblikovanje pohištvo po meri Slovenija podjetje iz Turčije (31 Ara, sl) | çıkmadı (een.ec.europa.eu, bizi.si, houzz) |
 
 ## Alınan dersler
 
@@ -241,13 +255,14 @@ Balkan (haftanın dili, ABD tabanlı arama aracı):
 - 26 Ara (tur 11): WebFetch bu turda izin istemeden çalıştı → canlı içerik doğrulaması yeniden mümkün; DOĞRULANAMADI yalnız gerçekten başarısız ölçüme yazılır.
 - 26 Ara (tur 11): Sayımda "form sayfası 26 / kvkk_consent 25" farkı /bireysel-ev-dekorasyonu/ formundan geliyor: o form Formspree'ye değil WhatsApp mesajına gider ve zorunlu `consent` kutusu var (tasarım gereği) → kural: bu farkı regresyon sayma; yalnız Formspree'ye giden formlarda `kvkk_consent` ara.
 
+- 31 Ara (tur 12): Kırık link testi `srcset` adaylarını taramıyordu; 960w dosyası hiç üretilmemiş görsel 8 Ara'dan beri 3 turdur kaçtı → kural: img/source `srcset` ve video `poster` dâhil her asset adayını dosya varlığıyla say; Playwright'ı yüksek DPR (2) ve masaüstü genişlikte de çalıştırıp 404 yanıtlarını say.
+- 31 Ara (tur 12): Dil ana sayfalarında WhatsApp `?text=` parametresi Türkçe kalmıştı; görünür metin sayımı bunu göremez → kural: wa.me `text` parametresini çözüp sayfa diliyle karşılaştır.
+- 31 Ara (tur 12): WebFetch izin isteği yine yanıtsız kaldı (canlı içerik DOĞRULANAMADI); yayın doğrulaması GitHub Pages deployments API'si ile.
+
 ## Sonraki turun önceliği
 
-0. Rehber/blog: her tur en fazla 1 yeni yazı önerisi (yalnız genel bilgi; rakam/iddia yok). Search Console ve IndexNow: aşağıdaki bölüm.
-
-1. Bu turun PR durumu: birleştiyse yayın sha'sını ve /hr/odabir-podnih-obloga/ sayfasını canlıda doğrula; birleşmediyse dalı main ile güncelle.
-2. 2027'ye girildiyse BEKLEYEN 13 (telif yılı) zorunlu.
-2b. Search Console + IndexNow bölümünü uygula (araç/ağ izni varsa yap, yoksa DOĞRULANAMADI ve engeli yaz).
-3. Balkan 6. hafta: sl çevirisi (/sl/<yerel-slug>/).
-3. BEKLEYEN 9–10 için kullanıcı yanıtı geldiyse uygula.
-4. Regresyon sayımı (llms.txt ↔ sitemap dahil) ve görünürlük gözlemi.
+1. 7 Oca: BEKLEYEN 13 telif yılı ZORUNLU (tek Python geçişi; build_articles.py ve diğer üreticilerdeki "© 2026" dahil; 2027'den önce yapılmaz).
+2. Bu turun PR durumu: birleştiyse yayın sha'sını ve /sl/dekoracija-majhnega-doma/ sayfasını doğrula; birleşmediyse dalı main ile güncelle.
+3. Balkan 7. hafta: sq çevirisi (/sq/<yerel-slug>/).
+4. Search Console yeniden gönderimi ve dizin kontrolü (araç varsa); IndexNow Actions günlüğünü oku.
+5. Regresyon sayımı (srcset/poster ve wa.me dili dahil) ve görünürlük gözlemi.
