@@ -204,7 +204,11 @@ def main():
     for a in ARTICLES:
         loc = f"{SITE}{a['section']}/{a['slug']}/"
         if loc not in s:
-            add += f"  <url><loc>{loc}</loc><lastmod>{DATE}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>\n"
+            alts = list(a.get("alternates", []))
+            if alts and not any(l == "x-default" for l, _ in alts):
+                alts.append(("x-default", next((p for l, p in alts if l.startswith("tr")), alts[0][1])))
+            xl = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{p}"/>' for l, p in alts)
+            add += f"  <url><loc>{loc}</loc><lastmod>{DATE}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>{xl}</url>\n"
     if add:
         s = s.replace("</urlset>", add + "</urlset>"); open(sm, "w").write(s)
     ll = os.path.join(ROOT, "llms.txt"); s = open(ll).read(); add = ""

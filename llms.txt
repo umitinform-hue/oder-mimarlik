@@ -106,6 +106,7 @@ Tasarım, özel üretim ve uygulama birlikte ya da ayrı ayrı görüşülebilir
 - [Alegerea dulapurilor de bucătărie: la ce să fiți atenți?](https://odermimarlik.com/ro/ghid-alegerea-dulapurilor-de-bucatarie/) — ro-RO; Türkçe asıl: https://odermimarlik.com/rehber/mutfak-dolabi-secimi/
 - [Priprema sajamskog standa: od dizajna do montaže](https://odermimarlik.com/sr/vodic-za-pripremu-sajamskog-standa/) — sr-RS; Türkçe asıl: https://odermimarlik.com/rehber/fuar-standi-hazirlik/
 - [Odabir podnih obloga: parket, laminat, keramika i vinil](https://odermimarlik.com/hr/odabir-podnih-obloga/) — hr-HR; Türkçe asıl: https://odermimarlik.com/blog/zemin-kaplamasi-secimi/
+- [Dekoracija majhnega doma: ideje, ki prostor naredijo zračnejši](https://odermimarlik.com/sl/dekoracija-majhnega-doma/) — sl-SI; Türkçe asıl: https://odermimarlik.com/blog/kucuk-ev-dekorasyonu/
 
 ## Güncel rehber ve blog yazıları (Aralık 2026)
 - [Avrupa'da Fuar Standı Kuralları: Yangın Sınıfı, Yükseklik ve Onay](https://odermimarlik.com/rehber/avrupa-fuar-standi-kurallari/): Avrupa fuarlarında stand malzemesi yangın sınıfı (B1, EN 13501-1), yükseklik sınırı ve stand onayı. Türk katılımcılar için kontrol listesi.
@@ -127,6 +128,6 @@ Tasarım, özel üretim ve uygulama birlikte ya da ayrı ayrı görüşülebilir
 
 ## Balkan language guides (December 2026)
 - [Правила за изложбени щандове в Европа: клас на горимост, височина и одобрение](https://odermimarlik.com/bg/rakovodstva/pravila-za-izlozhbeni-shtandove-v-evropa/): Материали за щандове на германски и европейски изложения: клас B1 / EN 13501-1, ограничения на височината и одобрение на щанда. Контролен списък за изложители.
-- [Reguli pentru standuri expoziționale în Europa: clasa de reacție la foc, înălțime și aprobare](https://odermimarlik.com/ro/ghiduri/reguli-standuri-expozitionale-europa/): Materiale pentru standuri la târgurile din Germania și Europa: clasa B1 / EN 13501-1, limite de înălțime și aprobarea standului. Listă de verificare pentru expozanți.
+- [Reguli pentru standuri expoziționale în Europa: clasa de reacție la foc, înălțime și aprobare](https://odermimarlik.com/ro/ghiduri/reguli-standuri-expozitionale-europa/): Materiale pentru standuri la târgurile din Germania și Europa: clasa B1 / EN 13501-1, limite de înălțime și aprobarea standului. Listă de verificare.
 - [Pravila za sajamske standove u Evropi: klasa gorivosti, visina i odobrenje](https://odermimarlik.com/sr/vodici/pravila-za-sajamske-standove-u-evropi/): Materijali za standove na sajmovima u Nemačkoj i Evropi: klasa B1 / EN 13501-1, ograničenja visine i odobrenje standa. Kontrolna lista za izlagače.
 - [Pravila za sajamske štandove u Europi: razred gorivosti, visina i odobrenje](https://odermimarlik.com/hr/vodici/pravila-za-sajamske-standove-u-europi/): Materijali za štandove na sajmovima u Njemačkoj i Europi: razred B1 / EN 13501-1, ograničenja visine i odobrenje štanda. Kontrolni popis za izlagače.

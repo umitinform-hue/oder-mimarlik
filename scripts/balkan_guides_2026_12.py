@@ -55,7 +55,7 @@ ARTICLES = [
  "lang": "ro", "section": "ro/ghiduri", "slug": "reguli-standuri-expozitionale-europa",
  "title": "Reguli pentru standuri expoziționale în Europa: clasa de reacție la foc, înălțime și aprobare",
  "seo_title": "Reguli pentru standuri expoziționale în Europa | Öder Mimarlık",
- "desc": "Materiale pentru standuri la târgurile din Germania și Europa: clasa B1 / EN 13501-1, limite de înălțime și aprobarea standului. Listă de verificare pentru expozanți.",
+ "desc": "Materiale pentru standuri la târgurile din Germania și Europa: clasa B1 / EN 13501-1, limite de înălțime și aprobarea standului. Listă de verificare.",
  "image": IMG, "image_alt": "Stand expozițional realizat la comandă",
  "answer": "La târgurile din Germania și din alte țări europene, materialele standului trebuie de regulă să fie cel puțin greu inflamabile (clasa B1 conform DIN 4102-1 sau o clasă precizată conform EN 13501-1). Standurile care depășesc înălțimea standard, au două niveluri sau sunt acoperite necesită aprobare prealabilă. Regulile exacte se află în ghidul tehnic al fiecărui centru expozițional, de aceea proiectul trebuie să le respecte de la început.",
  "sections": [
